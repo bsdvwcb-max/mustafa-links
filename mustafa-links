@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mustafa Qasim | الرؤية الرقمية</title>
+  <style>
+    :root {
+      --bg: #0C0C0D;
+      --card: #141416;
+      --line: #262522;
+      --text: #F3F1EC;
+      --muted: #A4A097;
+      --accent: #C5A869;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 18px 64px; }
+    .hero {
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px;
+    }
+    .avatar {
+      width: 76px; height: 76px; border-radius: 50%; object-fit: cover;
+      border: 2px solid var(--accent); background: #1e1d1a; flex-shrink: 0;
+    }
+    .badge { color: var(--accent); font-size: 13px; margin-bottom: 4px; }
+    h1 { margin: 0; font-size: 22px; }
+    .bio { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0; }
+    .stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; text-align: center; }
+    .stat strong { display: block; color: var(--accent); font-size: 18px; }
+    .section { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; margin-top: 14px; }
+    .section h2 { margin: 0 0 12px; font-size: 17px; color: var(--accent); }
+    .item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+    .item:first-of-type { border-top: 0; padding-top: 0; }
+    .btn {
+      display: inline-block; text-decoration: none; color: #0C0C0D; background: var(--accent);
+      padding: 8px 14px; border-radius: 10px; font-weight: 600; font-size: 13px; border: 0; cursor: pointer;
+    }
+    .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+    .admin-panel { display: none; margin-top: 14px; }
+    .admin-panel.open { display: block; }
+    .field { margin-bottom: 10px; }
+    .field label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+    .field input, .field textarea {
+      width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--line);
+      border-radius: 10px; padding: 10px; font-family: inherit;
+    }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .foot { margin-top: 22px; display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <div class="badge" id="statusText">متاح للتعامل المباشر</div>
+        <h1 id="nameText">Mustafa Qasim</h1>
+        <p class="bio" id="bioText">الرؤية الرقمية — بيع وشراء الحسابات، خدمات النمو، واستشارات موثوقة.</p>
+      </div>
+      <img id="avatarImg" class="avatar" src="https://placehold.co/160x160/141416/C5A869?text=MQ" alt="Mustafa Qasim" />
+    </header>
+
+    <section class="stats">
+      <div class="stat"><strong id="stat1">+234</strong><span>عدد تعاملات</span></div>
+      <div class="stat"><strong id="stat2">24/7</strong><span>متابعة فورية</span></div>
+      <div class="stat"><strong id="stat3">100%</strong><span>توثيق وتسليم</span></div>
+    </section>
+
+    <section class="section">
+      <h2>الخدمات المدفوعة</h2>
+      <div class="item"><div><strong>بيع وشراء حسابات</strong><div class="bio">تيك توك وإنستغرام حسب الطلب</div></div><a class="btn" id="waBtn1" href="https://wa.me/9647800000000" target="_blank">طلب</a></div>
+      <div class="item"><div><strong>دعم ونمو الحسابات</strong><div class="bio">باقات تفاعل ومتابعة متنوعة</div></div><a class="btn" id="waBtn2" href="https://wa.me/9647800000000" target="_blank">طلب</a></div>
+    </section>
+
+    <section class="section">
+      <h2>خدمات مجانية</h2>
+      <div class="item"><div><strong>فحص وتقييم الحساب</strong><div class="bio">مراجعة سريعة لحالة الحساب قبل الشراء</div></div><a class="btn btn-ghost" id="waBtn3" href="https://wa.me/9647800000000" target="_blank">استفد</a></div>
+      <div class="item"><div><strong>نصيحة بايو وأمان</strong><div class="bio">توجيه عملي لحماية الحساب وتنظيمه</div></div><a class="btn btn-ghost" id="waBtn4" href="https://wa.me/9647800000000" target="_blank">استفد</a></div>
+    </section>
+
+    <section class="section admin-panel" id="adminPanel">
+      <h2>لوحة التحكم (أدمن)</h2>
+      <div class="field"><label>الاسم</label><input id="inName" /></div>
+      <div class="field"><label>البايو</label><textarea id="inBio" rows="2"></textarea></div>
+      <div class="field"><label>إحصائية التعاملات</label><input id="inStat1" /></div>
+      <div class="field"><label>رقم واتساب (مثال: 96478...)</label><input id="inWa" /></div>
+      <div class="field"><label>رابط الصورة الشخصية</label><input id="inAvatar" /></div>
+      <div class="row">
+        <button class="btn" onclick="saveAdmin()">حفظ التعديلات</button>
+        <button class="btn btn-ghost" onclick="exportJson()">تصدير JSON</button>
+        <button class="btn btn-ghost" onclick="resetAdmin()">إعادة ضبط</button>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>Mustafa Qasim</span>
+      <button class="btn btn-ghost" onclick="toggleAdmin()">لوحة التحكم</button>
+    </footer>
+  </div>
+
+  <script>
+    const KEY = "mq_links_v1";
+    const defaults = {
+      name: "Mustafa Qasim",
+      bio: "الرؤية الرقمية — بيع وشراء الحسابات، خدمات النمو، واستشارات موثوقة.",
+      stat1: "+234",
+      wa: "9647800000000",
+      avatar: "https://placehold.co/160x160/141416/C5A869?text=MQ"
+    };
+    function loadData() {
+      try { return { ...defaults, ...JSON.parse(localStorage.getItem(KEY) || "{}") }; }
+      catch { return { ...defaults }; }
+    }
+    function applyData(d) {
+      document.getElementById("nameText").textContent = d.name;
+      document.getElementById("bioText").textContent = d.bio;
+      document.getElementById("stat1").textContent = d.stat1;
+      document.getElementById("avatarImg").src = d.avatar;
+      const url = "https://wa.me/" + d.wa.replace(/\D/g, "");
+      ["waBtn1","waBtn2","waBtn3","waBtn4"].forEach(id => document.getElementById(id).href = url);
+      document.getElementById("inName").value = d.name;
+      document.getElementById("inBio").value = d.bio;
+      document.getElementById("inStat1").value = d.stat1;
+      document.getElementById("inWa").value = d.wa;
+      document.getElementById("inAvatar").value = d.avatar;
+    }
+    function toggleAdmin() {
+      const panel = document.getElementById("adminPanel");
+      if (panel.classList.contains("open")) { panel.classList.remove("open"); return; }
+      const pin = prompt("أدخل رمز الأدمن (الافتراضي 1234):");
+      if (pin === "1234") panel.classList.add("open");
+    }
+    function saveAdmin() {
+      const d = {
+        name: document.getElementById("inName").value.trim() || defaults.name,
+        bio: document.getElementById("inBio").value.trim() || defaults.bio,
+        stat1: document.getElementById("inStat1").value.trim() || defaults.stat1,
+        wa: document.getElementById("inWa").value.trim() || defaults.wa,
+        avatar: document.getElementById("inAvatar").value.trim() || defaults.avatar
+      };
+      localStorage.setItem(KEY, JSON.stringify(d));
+      applyData(d);
+      alert("تم الحفظ في هذا المتصفح.");
+    }
+    function exportJson() {
+      const blob = new Blob([JSON.stringify(loadData(), null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "mustafa-links-config.json";
+      a.click();
+    }
+    function resetAdmin() {
+      localStorage.removeItem(KEY);
+      applyData(defaults);
+    }
+    applyData(loadData());
+  </script>
+</body>
+</html>
