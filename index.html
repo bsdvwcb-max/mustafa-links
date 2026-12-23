@@ -22,13 +22,67 @@
       line-height: 1.6;
     }
     .wrap { max-width: 720px; margin: 0 auto; padding: 28px 18px 64px; }
-    .hero {
-      display: flex; justify-content: space-between; align-items: center; gap: 16px;
-      background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px;
-    }
-    .avatar {
-      width: 76px; height: 76px; border-radius: 50%; object-fit: cover;
-      border: 2px solid var(--accent); background: #1e1d1a; flex-shrink: 0;
+  
+      
+        .fb-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 14px;
+  }
+  .fb-cover {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    background:
+      linear-gradient(180deg, rgba(12,12,12,.15), rgba(12,12,12,.85)),
+      url("./cover.jpg") center / cover no-repeat;
+    background-color: #18181c;
+  }
+  .fb-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0 18px 18px;
+    margin-top: -54px;
+    flex-wrap: wrap;
+  }
+  .fb-avatar-wrap {
+    position: relative;
+    width: 108px;
+    height: 108px;
+    border-radius: 50%;
+    padding: 3px;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+  .fb-avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #14141a;
+    display: block;
+  }
+  .fb-actions {
+    display: none;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 62px;
+  }
+  .fb-actions.owner { display: flex; }
+  .fb-btn {
+    background: rgba(12,12,12,.88);
+    color: var(--text);
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    padding: 7px 12px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+
     }
     .badge { color: var(--accent); font-size: 13px; margin-bottom: 4px; }
     h1 { margin: 0; font-size: 22px; }
